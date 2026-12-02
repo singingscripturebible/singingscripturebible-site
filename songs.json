@@ -699,6 +699,30 @@
       "bytes": 7151428
     },
     {
+      "id": "sAiJMMlBbs4",
+      "title": "I Am the Resurrection, and the Life",
+      "passage": "John 11:17–46",
+      "slug": "john-11-17-46",
+      "translation": "KJV",
+      "src": "assets/audio/sAiJMMlBbs4.mp3",
+      "artwork": "assets/img/songs/sAiJMMlBbs4-yt-640.webp",
+      "youtube": "https://www.youtube.com/watch?v=sAiJMMlBbs4",
+      "duration": 333.244,
+      "bytes": 6665551
+    },
+    {
+      "id": "_Mi_OxYxm38",
+      "title": "One Man Should Die for the People",
+      "passage": "John 11:47–12:19",
+      "slug": "john-11-47-12-19",
+      "translation": "KJV",
+      "src": "assets/audio/_Mi_OxYxm38.mp3",
+      "artwork": "assets/img/songs/_Mi_OxYxm38-yt-640.webp",
+      "youtube": "https://www.youtube.com/watch?v=_Mi_OxYxm38",
+      "duration": 318.171,
+      "bytes": 6364098
+    },
+    {
       "id": "fWaFEiuNoNs",
       "title": "No Condemnation",
       "passage": "Romans 8:1–17",
@@ -835,6 +859,8 @@
         "Q73Z9lVZmrk",
         "ZiqurMK53w8",
         "6v2ARejz-nw",
+        "sAiJMMlBbs4",
+        "_Mi_OxYxm38",
         "fWaFEiuNoNs",
         "P9FnLcV5dck",
         "DKxBIJN3Cqg",
@@ -944,7 +970,9 @@
         "PNHvNrv99zk",
         "Q73Z9lVZmrk",
         "ZiqurMK53w8",
-        "6v2ARejz-nw"
+        "6v2ARejz-nw",
+        "sAiJMMlBbs4",
+        "_Mi_OxYxm38"
       ]
     },
     {
