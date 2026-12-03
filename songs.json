@@ -723,6 +723,30 @@
       "bytes": 6364098
     },
     {
+      "id": "xEm_2QBubkU",
+      "title": "The Hour Is Come",
+      "passage": "John 12:20–43",
+      "slug": "john-12-20-43",
+      "translation": "KJV",
+      "src": "assets/audio/xEm_2QBubkU.mp3",
+      "artwork": "assets/img/songs/xEm_2QBubkU-yt-640.webp",
+      "youtube": "https://www.youtube.com/watch?v=xEm_2QBubkU",
+      "duration": 290.038,
+      "bytes": 5801420
+    },
+    {
+      "id": "G2lhY2MRmnM",
+      "title": "I Have Given You an Example",
+      "passage": "John 12:44–13:17",
+      "slug": "john-12-44-13-17",
+      "translation": "KJV",
+      "src": "assets/audio/G2lhY2MRmnM.mp3",
+      "artwork": "assets/img/songs/G2lhY2MRmnM-yt-640.webp",
+      "youtube": "https://www.youtube.com/watch?v=G2lhY2MRmnM",
+      "duration": 284.656,
+      "bytes": 5693796
+    },
+    {
       "id": "fWaFEiuNoNs",
       "title": "No Condemnation",
       "passage": "Romans 8:1–17",
@@ -861,6 +885,8 @@
         "6v2ARejz-nw",
         "sAiJMMlBbs4",
         "_Mi_OxYxm38",
+        "xEm_2QBubkU",
+        "G2lhY2MRmnM",
         "fWaFEiuNoNs",
         "P9FnLcV5dck",
         "DKxBIJN3Cqg",
@@ -972,7 +998,9 @@
         "ZiqurMK53w8",
         "6v2ARejz-nw",
         "sAiJMMlBbs4",
-        "_Mi_OxYxm38"
+        "_Mi_OxYxm38",
+        "xEm_2QBubkU",
+        "G2lhY2MRmnM"
       ]
     },
     {
